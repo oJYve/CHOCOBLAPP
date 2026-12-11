@@ -17,10 +17,10 @@ $pdo = getConnexion();
     <?php
     $menu = "<ul> <li> 1 - Liste des joueurs </li> <li> 2 - Classement des moins Chocoblastés </li> <li> 3 - Classement des plus Chocoblastés </li> <li> 4 - Classement des Chocoblasteurs</li>  <li>  5 - Déclarer un chocoblast </li> <li> 6 - Dernier Chocoblast</li> </ul>" ; 
     echo "$menu";
-    $choix = $_POST['choice'];
+    $choix = $_POST["choice"];
     ?>
     <form method="post" action="menu_web.php">
-        <input type="text" name="choice" value="">
+        <input type="text" name="choice">
         <input type="submit" action="">
     </form>
 

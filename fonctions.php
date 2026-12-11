@@ -1,17 +1,4 @@
 <?php
-/*function login(string $login, string $motDePasse, PDO $pdo) : int|null
-{
-    $sql = 'SELECT id FROM joueurs WHERE login=\''.$login.'\' AND password=md5(\''.$motDePasse.'\')';
-    $ligne = $pdo->query($sql)->fetch();
-    if(isset($ligne['id']))
-        {
-            return $ligne['id'];
-        }
-    else {
-        return null;
-    }
-}*/
-
 
 function dernierChocoblast(PDO $pdo): void
 {
